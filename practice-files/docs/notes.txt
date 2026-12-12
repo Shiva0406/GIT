@@ -1,0 +1,2 @@
+Git records project history.
+Git supports collaboration.
